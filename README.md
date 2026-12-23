@@ -2,7 +2,7 @@
 
 <img src="icon.png" alt="justLift" width="96">
 
-Download the Android APK from the [justLift v1.0.1 release](https://github.com/AhmedRii/justLift-releases/releases/tag/v1.0.1).
+Download the Android APK from the [justLift v1.1.0 release](https://github.com/AhmedRii/justLift-releases/releases/tag/v1.1.0).
 
 ## Getting started
 
