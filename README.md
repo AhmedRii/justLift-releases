@@ -4,11 +4,9 @@
 
 Download the Android APK from the [latest justLift release](https://github.com/AhmedRii/justLift-releases/releases/latest)!
 
-## Getting started
+## What is your goal? 
 
-**What is your goal?**
-
-This workout app happened because I had a LOT of complaints about workout log apps. Here are the main features.
+I've collected a LOT of complaints about workout log apps over the years. So, I fixed them. Here are some of the features.
 
 ## Creating and Saving Workouts
 
