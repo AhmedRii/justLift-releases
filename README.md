@@ -6,9 +6,9 @@ Download the Android APK from the [latest justLift release](https://github.com/A
 
 ## Getting started
 
-**Burenyuu~**
+**What is your goal?**
 
-This workout app happened because I had a LOT of complaints about workout log apps. Here are the main features!
+This workout app happened because I had a LOT of complaints about workout log apps. Here are the main features.
 
 ## Creating and Saving Workouts
 
